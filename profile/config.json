@@ -1,0 +1,27 @@
+{
+  "shortName": "AHMED",
+  "fullName": "Ahmed Sobhy",
+  "username": "AhmedSobhy28",
+  "role": "Full-Stack Developer · IT Networking Student",
+  "location": "Alexandria, Egypt",
+  "accent": "#EC510C",
+  "about": [
+    "IT student at Borg El Arab Technological University, networking track",
+    "Building web apps with React, Next.js and NestJS",
+    "Studying CCNA, Network+ and data analysis",
+    "Available for freelance"
+  ],
+  "stack": ["React", "Next.js", "TypeScript", "Node.js", "NestJS", "PostgreSQL", "Prisma", "Tailwind CSS", "Vite", "Python", "Java", "SQL", "Docker", "Git", "Linux", "Cisco Networking"],
+  "projects": [
+    {"name": "Network Design Generator", "description": "Turns device counts into a full network design with topology, VLSM IP plan, VLANs and Cisco IOS configs", "url": "https://github.com/AhmedSobhy28/network-design-generator"},
+    {"name": "MediTrust Core", "description": "Medicine verification platform", "url": "https://github.com/AhmedSobhy28/MediTrust-Core"},
+    {"name": "Dynamic QR Generator", "description": "QR codes with live preview and customization", "url": "https://github.com/AhmedSobhy28/dynamic-qr-gen"},
+    {"name": "Websites Security Checker", "description": "Checks a website's security headers and setup", "url": "https://github.com/AhmedSobhy28/Web-Security-Checker"}
+  ],
+  "links": [
+    {"name": "Portfolio", "url": "https://ahmedsobhy.vercel.app/"},
+    {"name": "LinkedIn", "url": "https://www.linkedin.com/in/ahmed-sobhy-mohamed-15064327"},
+    {"name": "Instagram", "url": "https://www.instagram.com/ahmed.sobhy._/"},
+    {"name": "Email", "url": "mailto:ah.sobhy07@gmail.com"}
+  ]
+}
