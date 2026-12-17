@@ -203,7 +203,7 @@ cfg.links.forEach((link,i)=>{
   });
 });
 
-card('footer',W,113,'git push origin main | Everything up-to-date','Terminal animation completes an orange square progress bar.',p=>{
+card('footer',W,113,'git push origin main | Everything up-to-date','Terminal animation completes a red square progress bar.',p=>{
   let out=square(29,24,14,p.accent,3)+label(p,53,35,'09 / TERMINAL')+text(249,35,'$ git push origin main',15,p.text,{weight:700})+rule(p,28,49,W-56);
   for(let i=0;i<30;i++) out+=square(29+i*26,61,19,p.grid,3)+step(square(29+i*26,61,19,shade(p,.65+(i%6)*.07),3),1+i*.75);
   return out+step(text(29,100,'Everything up-to-date',13,p.label,{weight:700}),24)+step(text(811,100,'100%',13,p.mute,{anchor:'end'}),24);
